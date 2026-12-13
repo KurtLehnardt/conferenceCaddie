@@ -23,7 +23,7 @@
   },
   "devDependencies": {
     "@capacitor/android": "8.6.0",
-    "@capacitor/cli": "8.6.0",
+    "@capacitor/cli": "8.7.1",
     "@capacitor/core": "8.6.0",
     "rolldown": "1.2.18",
     "typescript": "^7.0.2",
