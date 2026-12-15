@@ -27,7 +27,7 @@ buildscript {
                 "org.bouncycastle:bcpkix-jdk18on:1.87" to "GHSA-wg6q-6289-32hp; same release as bcprov",
                 "org.bouncycastle:bcutil-jdk18on:1.87" to "same release as bcprov",
                 "com.google.guava:guava:33.8.0-jre" to "GHSA-xxph-c9ww-hj94",
-                "io.opentelemetry:opentelemetry-api:1.68.0" to "GHSA-ccrj-gw8r-854m, GHSA-rcgg-9c38-7xpx",
+                "io.opentelemetry:opentelemetry-api:1.69.0" to "GHSA-ccrj-gw8r-854m, GHSA-rcgg-9c38-7xpx",
                 "org.bitbucket.b_c:jose4j:0.9.7" to "GHSA-3677-xxcr-wjqv",
                 "org.jdom:jdom2:2.0.6.1" to "GHSA-2363-cqg2-863c",
                 "org.apache.commons:commons-lang3:3.22.0" to "GHSA-j288-q9x7-2f5v",
@@ -69,7 +69,7 @@ subprojects {
 // so a rename cannot switch a floor off without notice.
 val toolingFloors = buildscript.configurations.getByName("classpath").dependencyConstraints
     .filter { it.reason.orEmpty().startsWith("tooling floor: ") }
-val nettyBom = "io.netty:netty-bom:4.1.140.Final"
+val nettyBom = "io.netty:netty-bom:4.1.142.Final"
 // Lowest allowed version per "group:name"; "group:*" covers every module of the group on the same major.
 val toolingFloorVersions = toolingFloors.associate { "${it.group}:${it.name}" to it.version!! } +
     ("io.netty:*" to nettyBom.substringAfterLast(':'))
